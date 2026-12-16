@@ -1,14 +1,14 @@
-## Hi there
-I'm Arthur, a fulltstack developer based in Brazil.
+### Hi, I'm Stuepp 👋
 
-I build whatever comes to mind.
+Full-Stack Software Engineer based in Florianópolis, Brazil (B.S. in Computer Science — UDESC).  
+I build production web platforms and data-driven applications.
 
-My main tech stack is react, typescript, tailwind. My favorite tools are figma, Obsidian, Trello.
+**Core Stack:** TypeScript · Next.js · React · Tailwind CSS · Python · FastAPI · PostgreSQL · Firebase · Docker
 
-I've some projects, but now days my favorites are [Typing Speed Test](https://github.com/Stuepp/Typing-Speed-Test) and [Breast Cancer Detection](https://github.com/Stuepp/Breast-Cancer-Detection-Challange).
+#### Featured Work
+- **[Navegações](https://github.com/Stuepp/Navegacoes)** — Interactive historical maritime atlas with 3D globe & fleets (`Next.js`, `Three.js`, `MapLibre`, `FastAPI`, `PostgreSQL`, `Docker`).
+- **[Portfolio](https://stuepp.github.io/portfolio/)** ([repo](https://github.com/Stuepp/portfolio)) — Bilingual (EN/PT-BR), WCAG color-blind-safe portfolio with an interactive Three.js voxel avatar.
+- **[Typing Speed Test](https://typing-speed-test-kohl-psi.vercel.app/)** ([repo](https://github.com/Stuepp/Typing-Speed-Test)) — Responsive typing benchmark app (`Next.js`, `TypeScript`, `Tailwind CSS`).
+- **[Delivery Company Analytics](https://deliverycompany-ds-problem-mwf7wfylhyyjrd8ytuvwdu.streamlit.app/)** ([repo](https://github.com/Stuepp/DeliveryCompany-DS-Problem)) — ETL & interactive logistics dashboard (`Python`, `Pandas`, `Plotly`, `Streamlit`).
 
----
-
-## About me:
-- I enjoy reading books and driking coffee;chimarrão (yerba mate)
-- Hobbies: Gym, make a few changes for me in mods of games that I like
+📫 **Connect:** [LinkedIn](https://www.linkedin.com/in/arthur-henrique-cavalcanti/) · [Portfolio](https://stuepp.github.io/portfolio/)
